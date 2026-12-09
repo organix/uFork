@@ -73,6 +73,7 @@ Syntax      | Examples
 ------------|--------
 <_sign_><_digits_> | 0 12 -345 +6_789
 <_base_>`#`<_digits_> | 16#C0de 2#1100_0000_1101_1110
+<_base_>`^`<_exponent_>`#`<_digits_> | 10^-3#123456 3^-1#2
 
 ### `Text` Literals
 
@@ -142,7 +143,7 @@ comes from one of only four places:
 
 Syntax      | Value
 ------------|--------
-`create `<_expr_>`                  | create an `Actor` with a `Script` and empty state
+`create `<_expr_>                   | create an `Actor` with a `Script` and empty state
 `create `<_expr_>` with `<_expr_>   | create an `Actor` with a `Script` and state `Dict`
 <_literal_>                         | literal value
 <_name_>                            | value bound to _name_ in the current `Actor`'s state `Dict` (or module definitions)
