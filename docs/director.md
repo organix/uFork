@@ -71,32 +71,41 @@ A [_Rational_](https://en.wikipedia.org/wiki/Rational_number) number.
 
 Syntax      | Examples
 ------------|--------
-<_sign_><_digits_> | 0 12 -345 +6_789
-<_base_>`#`<_digits_> | 16#C0de 2#1100_0000_1101_1110
+<_sign_><_digits_> | `0` `12` `-345` `+6_789`
+<_base_>`#`<_digits_> | `16#C0de` `2#1100_0000_1101_1110`
+<_base_>`^`<_exponent_>`#`<_digits_> | `10^-3#123456` `3^-1#2`
 
 ### `Text` Literals
 
 A sequence of characters (Unicode codepoints).
+The sequence is indexed by
+[_Natural_](https://en.wikipedia.org/wiki/Natural_number) numbers,
+starting with 0.
 
 Syntax      | Examples
 ------------|--------
-`"`<_characters_>`"` | "" "foo" "1st" "Can't say." "a line of text\n"
+`"`<_characters_>`"` | `""` `"foo"` `"1st"` `"Can't say."` `"a line of text\n"`
 
 ### `List` Literals
 
 A sequence of values.
+The sequence is indexed by
+[_Natural_](https://en.wikipedia.org/wiki/Natural_number) numbers,
+starting with 0.
 
 Syntax      | Examples
 ------------|--------
-`[`<_expr_>`, ` …`]` | [] [?, True, 42, "foo"]
+`[`<_expr_>`, ` …`]` | `[]` `[?, True, 42, "foo"]`
 
 ### `Dict` Literals
 
 A sequence of \{_key_, _value_\} members.
+The sequence is indexed by keys,
+which may be any value.
 
 Syntax      | Examples
 ------------|--------
-`{`<_expr_>`: `<_expr_>`, ` …`}` | {} {"one": 1, 0: False, True: ?}
+`{`<_expr_>`: `<_expr_>`, ` …`}` | `{}` `{"one": 1, 0: False, True: ?}`
 
 ### `Script` Literals
 
@@ -134,6 +143,7 @@ comes from one of only four places:
 
 Syntax      | Value
 ------------|--------
+`create `<_expr_>                   | create an `Actor` with a `Script` and empty state
 `create `<_expr_>` with `<_expr_>   | create an `Actor` with a `Script` and state `Dict`
 <_literal_>                         | literal value
 <_name_>                            | value bound to _name_ in the current `Actor`'s state `Dict` (or module definitions)
@@ -148,8 +158,8 @@ Syntax      | Value
 
 Symbol  | Operator          | Description
 --------|-------------------|--------------
-`\|\|`  | `or[`_b_, …`]`    | `Boolean` "or"
-`&&`    | `and[`_b_, …`]`   | `Boolean` "and"
+`\|\|`  | `or[`_b_, …`]`    | `Boolean` disjunction
+`&&`    | `and[`_b_, …`]`   | `Boolean` conjunction
 `==`    | `eq[`_v_, …`]`    | Equal to
 `!=`    | `neq[`_v_, …`]`   | Not equal
 `<`     | `lt[`_n_, …`]`    | Less than
@@ -162,7 +172,7 @@ Symbol  | Operator          | Description
 `/`     | `div[`_n_, …`]`   | `Number` division
 `^`     | `pow[`_n_, …`]`   | `Number` exponentiation (right binding)
 `^`     | `join[`_s_, …`]`  | Sequence concatenation (right binding)
-`!`     | `not[`_b_`]`      | `Boolean` "not" (prefix, no space)
+`!`     | `not[`_b_`]`      | `Boolean` complement (prefix, no space)
 `-`     | `neg[`_n_`]`      | `Number` negation (prefix, no space)
 `(` _expr_ `)` | —          | Grouping sub-expression
 
