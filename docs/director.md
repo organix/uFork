@@ -71,9 +71,9 @@ A [_Rational_](https://en.wikipedia.org/wiki/Rational_number) number.
 
 Syntax      | Examples
 ------------|--------
-<_sign_><_digits_> | `0 12 -345 +6_789`
-<_base_>`#`<_digits_> | `16#C0de 2#1100_0000_1101_1110`
-<_base_>`^`<_exponent_>`#`<_digits_> | `10^-3#123456 3^-1#2`
+<_sign_><_digits_> | `0` `12` `-345` `+6_789`
+<_base_>`#`<_digits_> | `16#C0de` `2#1100_0000_1101_1110`
+<_base_>`^`<_exponent_>`#`<_digits_> | `10^-3#123456` `3^-1#2`
 
 ### `Text` Literals
 
@@ -84,7 +84,7 @@ starting with 0.
 
 Syntax      | Examples
 ------------|--------
-`"`<_characters_>`"` | `"" "foo" "1st" "Can't say." "a line of text\n"`
+`"`<_characters_>`"` | `""` `"foo"` `"1st"` `"Can't say."` `"a line of text\n"`
 
 ### `List` Literals
 
@@ -95,7 +95,7 @@ starting with 0.
 
 Syntax      | Examples
 ------------|--------
-`[`<_expr_>`, ` …`]` | `[] [?, True, 42, "foo"]`
+`[`<_expr_>`, ` …`]` | `[]` `[?, True, 42, "foo"]`
 
 ### `Dict` Literals
 
@@ -105,7 +105,7 @@ which may be any value.
 
 Syntax      | Examples
 ------------|--------
-`{`<_expr_>`: `<_expr_>`, ` …`}` | `{} {"one": 1, 0: False, True: ?}`
+`{`<_expr_>`: `<_expr_>`, ` …`}` | `{}` `{"one": 1, 0: False, True: ?}`
 
 ### `Script` Literals
 
