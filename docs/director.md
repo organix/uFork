@@ -77,6 +77,9 @@ Syntax      | Examples
 ### `Text` Literals
 
 A sequence of characters (Unicode codepoints).
+The sequence is indexed by
+[_Natural_](https://en.wikipedia.org/wiki/Natural_number) numbers,
+starting with 0.
 
 Syntax      | Examples
 ------------|--------
@@ -85,6 +88,9 @@ Syntax      | Examples
 ### `List` Literals
 
 A sequence of values.
+The sequence is indexed by
+[_Natural_](https://en.wikipedia.org/wiki/Natural_number) numbers,
+starting with 0.
 
 Syntax      | Examples
 ------------|--------
@@ -93,6 +99,8 @@ Syntax      | Examples
 ### `Dict` Literals
 
 A sequence of \{_key_, _value_\} members.
+The sequence is indexed by keys,
+which may be any value.
 
 Syntax      | Examples
 ------------|--------
@@ -134,6 +142,7 @@ comes from one of only four places:
 
 Syntax      | Value
 ------------|--------
+`create `<_expr_>`                  | create an `Actor` with a `Script` and empty state
 `create `<_expr_>` with `<_expr_>   | create an `Actor` with a `Script` and state `Dict`
 <_literal_>                         | literal value
 <_name_>                            | value bound to _name_ in the current `Actor`'s state `Dict` (or module definitions)
