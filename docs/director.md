@@ -158,8 +158,8 @@ Syntax      | Value
 
 Symbol  | Operator          | Description
 --------|-------------------|--------------
-`\|\|`  | `or[`_b_, …`]`    | `Boolean` "or"
-`&&`    | `and[`_b_, …`]`   | `Boolean` "and"
+`\|\|`  | `or[`_b_, …`]`    | `Boolean` disjunction
+`&&`    | `and[`_b_, …`]`   | `Boolean` conjunction
 `==`    | `eq[`_v_, …`]`    | Equal to
 `!=`    | `neq[`_v_, …`]`   | Not equal
 `<`     | `lt[`_n_, …`]`    | Less than
@@ -172,7 +172,7 @@ Symbol  | Operator          | Description
 `/`     | `div[`_n_, …`]`   | `Number` division
 `^`     | `pow[`_n_, …`]`   | `Number` exponentiation (right binding)
 `^`     | `join[`_s_, …`]`  | Sequence concatenation (right binding)
-`!`     | `not[`_b_`]`      | `Boolean` "not" (prefix, no space)
+`!`     | `not[`_b_`]`      | `Boolean` complement (prefix, no space)
 `-`     | `neg[`_n_`]`      | `Number` negation (prefix, no space)
 `(` _expr_ `)` | —          | Grouping sub-expression
 
