@@ -19,7 +19,7 @@ fib_svc:  // {} <- {"cust", "n"}
         send {
             "cust": k_fib
             "n": (@.n - 2)
-        } to create fib_svc with {}
+        } to create fib_svc
     else
         send {"value": @.n} to @.cust
 
@@ -32,7 +32,7 @@ fib_k1:  // {"cust", "value"} <- {"value"}
 
 boot:  // {} <- {dev_caps}
     let debug_dev be @["debug"]
-    let fib be create fib_svc with {}
+    let fib be create fib_svc
     send {"cust": debug_dev, "n": 9} to fib
 
 export[boot, svc]
@@ -181,8 +181,8 @@ Symbol  | Operator          | Description
 Operator                        | Description
 --------------------------------|--------------
 `type_of[`_value_`]`            | `Type` of _value_
-`keys[`_dict_`]`                | `List` of unique keys in _dict_
-`members[`_dict_`]`             | `List` of `{`_k_, _v_`}` pairs in _dict_
+`keys[`_dict_`]`                | `List` of indexable keys in _dict_
+`members[`_dict_`]`             | `List` of `{`_key_: _value_`}` bindings in _dict_
 `prune[`_dict_`]`               | Canonical representation of _dict_
 `floor[`_n_`]`                  | Integer ≤ _n_
 `trunc[`_n_`]`                  | `ceil[`_n_`]` if _n_ < 0, else `floor[`_n_`]`
@@ -191,3 +191,4 @@ Operator                        | Description
 `min[`_n_, …`]`                 | Least `Number`
 `slice[`_s_, _from_, _upto_`]`  | Sequence elements \[_from_, _upto_\)
 `length[`_s_`]`                 | Number of elements in _s_
+`index_of[`_s_, _value_`]`      | Index of _value_ in _s_, or `?`
