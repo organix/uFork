@@ -181,14 +181,14 @@ Symbol  | Operator          | Description
 Operator                        | Description
 --------------------------------|--------------
 `type_of[`_value_`]`            | `Type` of _value_
+`floor[`_n_`]`                  | Greatest integer ≤ _n_
+`trunc[`_n_`]`                  | `ceil[`_n_`]` if _n_ < 0, else `floor[`_n_`]`
+`ceil[`_n_`]`                   | Least integer ≥ _n_
+`min[`_n_, …`]`                 | Least `Number`
+`max[`_n_, …`]`                 | Greatest `Number`
 `keys[`_dict_`]`                | `List` of indexable keys in _dict_
 `members[`_dict_`]`             | `List` of `{`_key_: _value_`}` bindings in _dict_
 `prune[`_dict_`]`               | Canonical representation of _dict_
-`floor[`_n_`]`                  | Integer ≤ _n_
-`trunc[`_n_`]`                  | `ceil[`_n_`]` if _n_ < 0, else `floor[`_n_`]`
-`ceil[`_n_`]`                   | Integer ≥ _n_
-`max[`_n_, …`]`                 | Greatest `Number`
-`min[`_n_, …`]`                 | Least `Number`
 `slice[`_s_, _from_, _upto_`]`  | Sequence elements \[_from_, _upto_\)
 `length[`_s_`]`                 | Number of elements in _s_
 `index_of[`_s_, _value_`]`      | Index of _value_ in _s_, or `?`
