@@ -161,7 +161,7 @@ Symbol  | Operator          | Description
 `\|\|`  | `or[`_b_, …`]`    | `Boolean` disjunction
 `&&`    | `and[`_b_, …`]`   | `Boolean` conjunction
 `==`    | `eq[`_v_, …`]`    | Equal to
-`!=`    | `neq[`_v_, …`]`   | Not equal
+`!=`    | `neq[`_v_, _w_`]` | Not equal
 `<`     | `lt[`_n_, …`]`    | Less than
 `<=`    | `leq[`_n_, …`]`   | Less or equal
 `>`     | `gt[`_n_, …`]`    | Greater than
