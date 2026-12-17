@@ -153,6 +153,7 @@ Syntax      | Value
 <_expr_>`.`<_name_>                 | equivalent to <_expr_>`["`<_name_>`"]`
 <_oper_>`[`<_expr_>`, ` …`]`        | value of the built-in operator, or `?`
 <_expr_>` `<_infix_>` `<_expr_>     | equivalent to <_oper_>`[`<_expr_>`, `<_expr_>`]`
+<_type_>`[`<_expr_>`]`              | conversion to <_type_>, or `?`
 
 #### Symbolic Operators
 
@@ -190,5 +191,5 @@ Operator                        | Description
 `members[`_dict_`]`             | `List` of `{`_key_: _value_`}` bindings in _dict_
 `prune[`_dict_`]`               | Canonical representation of _dict_
 `slice[`_s_, _from_, _upto_`]`  | Sequence elements \[_from_, _upto_\)
-`length[`_s_`]`                 | Number of elements in _s_
 `index_of[`_s_, _value_`]`      | Index of _value_ in _s_, or `?`
+`length[`_s_`]`                 | Number of elements in _s_
